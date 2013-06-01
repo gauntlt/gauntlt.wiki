@@ -1,3 +1,3 @@
-Welcome to the gauntlet wiki!
+Welcome to the gauntlet wiki! 
 
 See the 'pages' section for how-tos.
