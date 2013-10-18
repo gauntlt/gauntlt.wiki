@@ -1,1 +1,0 @@
-See the README.md in the root of the project for instructions.
