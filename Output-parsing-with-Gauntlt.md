@@ -1,4 +1,3 @@
-# Output parsing with Gauntlt
 Gauntlt includes a collection of pre-defined steps that can handle output from the previous step.  We can check stderr and stdout, simple matching, regex matching and even parse XML. Gauntlt gets most of this functionality from [Aruba](https://github.com/cucumber/aruba).  
 
 ## Finding the available steps
