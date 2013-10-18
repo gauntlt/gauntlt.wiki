@@ -11,13 +11,38 @@ Then the output should contain "XYZ"
 ```
 ```
 Then the output should contain:
-"""
-Some longer string that you want to find
-And something else you want to match
-"""
+  """
+  Some longer string that you want to find
+  And something else you want to match
+  """
 ```
 Both of these statements are equal and it is generally better practice to use the triple quote when looking to match for multi-line strings. 
 
 This step will check the entire output from the previous step and see if the output contains this string.  It is sensitive to spacing and sometimes security tools change up the way they present output in standard out so you want to make sure to watch for that.  Nmap output changes and it makes it difficult to use for this type of output parsing.
 
+You can also do negative checks
+```
+Then the output should not contain "XYZ"
+```
+```
+Then the output should not contain:
+  """
+  Some longer string that you want to find
+  And something else you want to match
+  """
+```
+
+### Match RegEx
+
+```
+Then the output should match /80.tcp\s+open/
+```
+This uses RegEx to match the output.  In this example it fixes the spacing inconsistencies you sometimes get in output from nmap.  You can also use the triple quote method to do a match which is equivalent.
+
+```
+Then the output should match:
+  """
+  80\/tcp\s+open
+  """
+```
 
