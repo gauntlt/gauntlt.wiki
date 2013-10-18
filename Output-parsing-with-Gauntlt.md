@@ -1,0 +1,23 @@
+## Intro
+Gauntlt has a lot of different ways to parse output.  Here are some examples of steps you can add to your attack files.
+
+## Examples
+In these examples we will be using the Gherkin `Then` but you could easily use `Given` or `When` however we find when paring output you will probably want to use the word `Then` to make it more readable.
+
+### Find a String
+
+```
+Then the output should contain "XYZ"
+```
+```
+Then the output should contain:
+"""
+Some longer string that you want to find
+And something else you want to match
+"""
+```
+Both of these statements are equal and it is generally better practice to use the triple quote when looking to match for multi-line strings. 
+
+This step will check the entire output from the previous step and see if the output contains this string.  It is sensitive to spacing and sometimes security tools change up the way they present output in standard out so you want to make sure to watch for that.  Nmap output changes and it makes it difficult to use for this type of output parsing.
+
+
