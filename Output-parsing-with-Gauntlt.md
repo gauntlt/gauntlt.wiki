@@ -5,7 +5,7 @@ One of the best ways to get started parsing output is to look through all the st
 ```
 $ gauntlt --allsteps
 ```
-Gauntlt has a lot of different ways to parse output.  Here are some examples of steps you can add to your attack files.  For more on working with the Gauntlt command line, please see "Working with the Gauntlt Command Line Interface (CLI)"
+Gauntlt has a lot of different ways to parse output.  Here are some examples of steps you can add to your attack files.  For more on working with the Gauntlt command line, please see [Working with the Gauntlt Command Line Interface (CLI)](https://github.com/gauntlt/gauntlt/wiki/Working-with-the-Gauntlt-Command-Line-Interface-(CLI)).
 
 
 ## Examples
