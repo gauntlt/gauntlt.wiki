@@ -1,5 +1,4 @@
-## Get started using gauntlt in 3 easy steps
-To get started with gauntlt we recommend ruby 1.9.3.  
+Get started using gauntlt in 3 easy steps!  To get started with gauntlt we recommend ruby 1.9.3.  
 
 ## 1. Install the gem
 ```
