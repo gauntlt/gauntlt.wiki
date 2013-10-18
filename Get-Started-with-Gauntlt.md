@@ -1,4 +1,5 @@
 ## Get started using gauntlt in 3 easy steps
+To get started with gauntlt we recommend ruby 1.9.3.  
 
 ## 1. Install the gem
 ```
@@ -32,7 +33,7 @@ Feature: simple nmap attack to check for open ports
 ```
 
 ## Run gauntlt
-Run gauntlt to launch the attack defined above.  By default gauntlt will search the directory it is in and all sub-directories for files ending `.attack` 
+Run gauntlt to launch the attack defined above.  By default gauntlt will search the directory it is in and all sub-directories for files ending with the `.attack` extension. 
 ```
 $ gauntlt
 ```
