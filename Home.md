@@ -10,3 +10,4 @@ We recommend running gauntlt using `ruby 1.9.3` and installing it from rubygems 
 * [Output parsing with Gauntlt](https://github.com/gauntlt/gauntlt/wiki/Output-parsing-with-Gauntlt)
 * [Using Cucumber Profiles and Environment Variables with Gauntlt](https://github.com/gauntlt/gauntlt/wiki/Using-Cucumber-Profiles-and-Environment-Variables-with-Gauntlt)
 * [Attack Steps](https://github.com/gauntlt/gauntlt/wiki/Attack-Steps) 
+* [Assert your network services from the outside in](https://github.com/gauntlt/gauntlt/wiki/Assert-your-network-services-from-the-outside-in-using-gauntlt)
